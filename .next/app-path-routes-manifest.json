@@ -1,0 +1,10 @@
+{
+  "/_global-error/page": "/_global-error",
+  "/_not-found/page": "/_not-found",
+  "/api/chat/route": "/api/chat",
+  "/api/memory/route": "/api/memory",
+  "/api/status/route": "/api/status",
+  "/api/tts/route": "/api/tts",
+  "/favicon.ico/route": "/favicon.ico",
+  "/page": "/"
+}
